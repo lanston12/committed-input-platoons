@@ -1,0 +1,2 @@
+# Keep the frozen MATLAB inputs and reference CSVs byte-identical on checkout.
+* -text
